@@ -5,6 +5,8 @@ import base64
 import time
 from pathlib import Path
 
+import utils.transport
+import utils.session
 # --- Configuration ---
 BACKEND_URL = "http://localhost:8000/api/chat"
 st.set_page_config(
